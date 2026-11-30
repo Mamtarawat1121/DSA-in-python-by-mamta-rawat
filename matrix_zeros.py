@@ -1,10 +1,26 @@
-# brute force 
+matrix = [[1, 2, 3, 4],
+          [5, 0, 7, 8],
+          [9, 10, 11, 12],
+          [13, 14, 0, 16]]
 
-def mark_infinity(matrix,row,col):
-    r = len(matrix), c= len(matrix[0])
-    for i in range(0,r):
-        if matrix[i][col]!=0:
-            matrix[i][col] = float("inf")
-    for j in range(0,c):
-        if matrix[row][j]!=0:
-            matrix[row][j] = float("inf")        
+rows = len(matrix)
+cols = len(matrix[0])
+
+zero_rows = set()
+zero_cols = set()
+
+# Step 1: find the zeros
+for i in range(rows):
+    for j in range(cols):
+        if matrix[i][j] == 0:
+            zero_rows.add(i)
+            zero_cols.add(j)
+
+# Step 2: set rows and columns to zero
+for i in range(rows):
+    for j in range(cols):
+        if i in zero_rows or j in zero_cols:
+            matrix[i][j] = 0
+
+for row in matrix:
+    print(*row)
