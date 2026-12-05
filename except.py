@@ -10,7 +10,8 @@ try:
 
         lst.append(num)
 
-    print("List =", lst)
+    print("List =", lst
+          )
 
 except ValueError as e:
     print("Exception:", e)
