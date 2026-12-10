@@ -9,6 +9,7 @@ for row in matrix:
     print(row)
 
 def rotate_matrix(matrix):
+    
 
  n = len(matrix)
  result = [[0 for _ in range(n)] for _ in range(n)]
@@ -16,6 +17,7 @@ def rotate_matrix(matrix):
     for j in range(0, n):
         result[j][n - 1 - i] = matrix[i][j] 
     return result    
+
 print(rotate_matrix(matrix))
 
     
