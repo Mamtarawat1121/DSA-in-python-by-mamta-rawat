@@ -37,6 +37,10 @@ print("Upper triangle sum:", upper_sum)
 #Lower triangle diagonal  
     
     
+    
+    
+    
+    
 print("Lower triangular matrix:")
 lower_sum = 0
 for i in range(rows):
