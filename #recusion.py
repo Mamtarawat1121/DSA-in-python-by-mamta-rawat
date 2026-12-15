@@ -1,7 +1,7 @@
 #recusion
 
 
-head recursion
+# head recursion
 
 count=0
 def func():
@@ -12,6 +12,7 @@ def func():
     count += 1
     func()       
 func()
+
 
 #tail recursion
 
