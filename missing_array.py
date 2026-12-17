@@ -39,6 +39,7 @@ n = len(nums) + 1
 
 result = n*(n+1)//2 - sum(nums)
 
+
 print(result)
 
 
