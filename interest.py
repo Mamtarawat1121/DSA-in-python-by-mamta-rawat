@@ -34,6 +34,9 @@ class SavingsAccount(Account):
 
 s = SavingsAccount("SBI", "Mamta", 10000, 5)
 
+
+
+
 s.bank_details()
 s.deposit(2000)
 
