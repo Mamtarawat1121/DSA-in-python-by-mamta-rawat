@@ -6,11 +6,13 @@ class Bank:
         print("Bank:", self.bank_name)
 
 
+
 class Account(Bank):
     def __init__(self, bank_name, name, balance):
         super().__init__(bank_name)
         self.name = name
         self.__balance = balance
+
 
     def deposit(self, amount):
         if amount > 0:
